@@ -1,0 +1,3 @@
+*.db
+data/ecommerce_database.db
+data/cleaned/cleaned_data.csv
